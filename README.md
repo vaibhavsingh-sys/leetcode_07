@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0072-edit-distance](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0072-edit-distance) |
 | [0139-word-break](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0139-word-break) |
 | [0474-ones-and-zeroes](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0474-ones-and-zeroes) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0063-unique-paths-ii) |
+| [0072-edit-distance](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0072-edit-distance) |
 | [0120-triangle](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0152-maximum-product-subarray) |
