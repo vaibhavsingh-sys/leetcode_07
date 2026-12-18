@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0063-unique-paths-ii) |
 | [0120-triangle](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0120-triangle) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0072-edit-distance) |
 | [0097-interleaving-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0097-interleaving-string) |
@@ -234,4 +236,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0354-russian-doll-envelopes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
