@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0097-interleaving-string) |
 | [0139-word-break](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0151-reverse-words-in-a-string) |
+| [0412-fizz-buzz](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0412-fizz-buzz) |
 | [0474-ones-and-zeroes](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0516-longest-palindromic-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0013-roman-to-integer) |
+| [0412-fizz-buzz](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1248-count-number-of-nice-subarrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0412-fizz-buzz) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 ## Ordered Set
 |  |
