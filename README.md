@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0072-edit-distance) |
 | [0097-interleaving-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0097-interleaving-string) |
 | [0139-word-break](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0139-word-break) |
+| [0151-reverse-words-in-a-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0151-reverse-words-in-a-string) |
 | [0474-ones-and-zeroes](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0516-longest-palindromic-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -243,4 +244,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0053-maximum-subarray) |
+## Two Pointers
+|  |
+| ------- |
+| [0151-reverse-words-in-a-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0151-reverse-words-in-a-string) |
 <!---LeetCode Topics End-->
