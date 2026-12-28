@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0518-coin-change-ii) |
 | [0740-delete-and-earn](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0930-binary-subarrays-with-sum) |
+| [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
 | [0992-subarrays-with-k-different-integers](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1248-count-number-of-nice-subarrays) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -133,12 +134,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0063-unique-paths-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Tree
@@ -256,4 +259,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0151-reverse-words-in-a-string) |
+## Backtracking
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
