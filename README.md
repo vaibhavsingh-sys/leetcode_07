@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0013-roman-to-integer) |
 | [0139-word-break](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0139-word-break) |
+| [0491-non-decreasing-subsequences](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0491-non-decreasing-subsequences) |
 | [0740-delete-and-earn](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0992-subarrays-with-k-different-integers) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0435-non-overlapping-intervals) |
 | [0474-ones-and-zeroes](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0474-ones-and-zeroes) |
+| [0491-non-decreasing-subsequences](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0491-non-decreasing-subsequences) |
 | [0518-coin-change-ii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0518-coin-change-ii) |
 | [0740-delete-and-earn](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0930-binary-subarrays-with-sum) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0491-non-decreasing-subsequences](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0491-non-decreasing-subsequences) |
 | [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
@@ -262,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0491-non-decreasing-subsequences](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0491-non-decreasing-subsequences) |
 | [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
 ## Hamiltonian Path
 |  |
