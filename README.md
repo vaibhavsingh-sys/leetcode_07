@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0151-reverse-words-in-a-string) |
 | [0412-fizz-buzz](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0412-fizz-buzz) |
 | [0474-ones-and-zeroes](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0474-ones-and-zeroes) |
+| [0482-license-key-formatting](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0482-license-key-formatting) |
 | [0516-longest-palindromic-subsequence](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0516-longest-palindromic-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
