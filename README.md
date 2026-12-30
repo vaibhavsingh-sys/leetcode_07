@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0474-ones-and-zeroes) |
 | [0491-non-decreasing-subsequences](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0491-non-decreasing-subsequences) |
 | [0518-coin-change-ii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0518-coin-change-ii) |
+| [0566-reshape-the-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0566-reshape-the-matrix) |
 | [0740-delete-and-earn](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0930-binary-subarrays-with-sum) |
 | [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0063-unique-paths-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0566-reshape-the-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0566-reshape-the-matrix) |
 | [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0412-fizz-buzz) |
+| [0566-reshape-the-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0566-reshape-the-matrix) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 ## Ordered Set
 |  |
