@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0518-coin-change-ii) |
 | [0566-reshape-the-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0605-can-place-flowers) |
+| [0661-image-smoother](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0661-image-smoother) |
 | [0740-delete-and-earn](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0740-delete-and-earn) |
 | [0930-binary-subarrays-with-sum](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0930-binary-subarrays-with-sum) |
 | [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0063-unique-paths-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0566-reshape-the-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0566-reshape-the-matrix) |
+| [0661-image-smoother](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0661-image-smoother) |
 | [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3882-minimum-xor-path-in-a-grid) |
