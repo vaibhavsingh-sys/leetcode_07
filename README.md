@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Prefix Sum
 |  |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1248-count-number-of-nice-subarrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Counting
 |  |
