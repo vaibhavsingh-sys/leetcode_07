@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0661-image-smoother](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0661-image-smoother) |
 | [0733-flood-fill](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0733-flood-fill) |
 | [0740-delete-and-earn](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0740-delete-and-earn) |
+| [0766-toeplitz-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0766-toeplitz-matrix) |
 | [0930-binary-subarrays-with-sum](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0930-binary-subarrays-with-sum) |
 | [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
 | [0992-subarrays-with-k-different-integers](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0992-subarrays-with-k-different-integers) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0566-reshape-the-matrix) |
 | [0661-image-smoother](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0661-image-smoother) |
 | [0733-flood-fill](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0733-flood-fill) |
+| [0766-toeplitz-matrix](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0766-toeplitz-matrix) |
 | [0980-unique-paths-iii](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0980-unique-paths-iii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3882-minimum-xor-path-in-a-grid) |
