@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1796-second-largest-digit-in-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0516-longest-palindromic-subsequence) |
 | [0806-number-of-lines-to-write-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/0806-number-of-lines-to-write-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/1796-second-largest-digit-in-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhavsingh-sys/leetcode_07/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
